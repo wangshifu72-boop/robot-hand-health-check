@@ -13,7 +13,7 @@ Public simulation models of robot hands can load without a warning and still giv
 |---|---|---|
 | LEAP Hand (Menagerie) | two thumb joint ranges are on the wrong joints; the left thumb's `th_axl` turns the wrong way | [mujoco_menagerie #426](https://github.com/google-deepmind/mujoco_menagerie/issues/426) |
 | Shadow Hand (Menagerie) | four fingers stop 11 to 13° short of 90° | [mujoco_menagerie #427](https://github.com/google-deepmind/mujoco_menagerie/issues/427) |
-| DG-5F, DG-3F (Tesollo) | finger bases start inside the palm's collision hull, so the joints move without any input | [tesollo_model #6](https://github.com/tesollodelto/tesollo_model/issues/6), reproduced by the maker |
+| DG-5F, DG-3F (Tesollo) | finger bases start inside the palm's collision hull, so the joints move without any input | [tesollo_model #6](https://github.com/tesollodelto/tesollo_model/issues/6), reproduced by the maker; fix proposed in [#7](https://github.com/tesollodelto/tesollo_model/pull/7) |
 | DexHand021 (DexRobot) | joints oscillate and miss targets on MuJoCo 4.x | [dexrobot_mujoco #4](https://github.com/DexRobot/dexrobot_mujoco/issues/4) |
 | Fourier hand (robosuite) | right hand 6.0 kg, left hand 1.2 kg | [robosuite #902](https://github.com/ARISE-Initiative/robosuite/issues/902) |
 | Revo 3 (BrainCo) | the URDF converter adds about 1.2 kg | [brainco-description #8](https://github.com/BrainCoTech/brainco-description/issues/8) |
