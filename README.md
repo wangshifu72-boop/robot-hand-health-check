@@ -19,6 +19,7 @@ Public simulation models of robot hands can load without a warning and still giv
 | Revo 3 (BrainCo) | the URDF converter adds about 1.2 kg | [brainco-description #8](https://github.com/BrainCoTech/brainco-description/issues/8) |
 | Dex5-S left (Unitree) | recent MuJoCo versions refuse to load the URDF | [unitree_ros #164](https://github.com/unitreerobotics/unitree_ros/issues/164) |
 | Several Unitree robots | URDF and MJCF of the same robot disagree: finger coupling, torque limits, masses | [unitree_ros #165](https://github.com/unitreerobotics/unitree_ros/issues/165) |
+| T2 with hands or grippers (Booster) | the wrist centre of mass is 23 to 134 mm off, left behind by a URDF import bug in MuJoCo 3.3.3 to 3.10.0 | [booster_assets #5](https://github.com/BoosterRobotics/booster_assets/issues/5); fix proposed in [#6](https://github.com/BoosterRobotics/booster_assets/pull/6) |
 
 Status on 31 December 2026. The table and report also describe faults that have not been reported yet.
 

@@ -59,8 +59,7 @@ These got a shorter check, so the columns differ. A cell says "not run" where a 
 | Allegro, L+R (Menagerie) | Allegro ROS URDF | same kinematics and ranges; that URDF has no masses |
 | Aero Hand Open, L+R (Menagerie) | maker's current URDF | thumb joints up to 4 mm and 2° apart and masses differ; the two files come from different revisions |
 | Ability Hand, L+R (PSYONIC) | maker's URDF | second finger joints start 2 to 5° further bent in the MJCF; thumb ranges 10 to 20° wider |
-| DG-5F-S (Tesollo) | maker's URDF | identical for all moving links |
-| DG-5F-M and DG-3F-M (Tesollo) | maker's URDF | same kinematics and masses; fingertip centre of mass up to 12 mm apart, small effect |
+| DG-5F-M, DG-5F-S and DG-3F-M (Tesollo) | maker's URDF | same kinematics and masses; fingertip centre of mass 2 to 14 mm apart, from a wrong URDF import (see below); small effect |
 | DexHand021, L+R (DexRobot) | maker's URDF | spread joints `joint2_1` and `joint4_1` reach 0.3 rad in the MJCF and 0.6 in the URDF; the MJCF was corrected on purpose |
 
 **Unitree robots with hands.** The files of the same robot disagree in several places: finger joints that are coupled in the URDF have independent motors in the MJCF (H1, H1_2), the Dex3-1 thumb limit is 0.724 against 0.611 rad (G1), and the FTP hand base weighs 3.02 kg on the H1_2 and 0.62 kg on the G1. Robot-level differences are listed in [unitree_ros #165](https://github.com/unitreerobotics/unitree_ros/issues/165).
@@ -68,6 +67,25 @@ These got a shorter check, so the columns differ. A cell says "not run" where a 
 `scripts/gyration.py` looks for links whose mass and inertia do not fit together. It read 1239 URDF and MJCF files. Most hits are placeholder values in objects and grippers. The two worth reporting were the Unitree B2 head (100 kg) and the FTP hand above.
 
 **Not checked, because no licence was found:** AgiBot OmniHand (`AgibotTech/agilink_omnihand_description`) and RobotEra XHand1 Pro (`roboterax/xhand1pro`).
+
+## Wrong inertias left behind by an old URDF import
+
+MuJoCo 3.3.3 to 3.10.0 merged the inertia of a link attached by a fixed joint into its parent wrongly when it imported a URDF. The mass was right, but the centre of mass was not. This was reported and fixed in MuJoCo itself ([#2982](https://github.com/google-deepmind/mujoco/issues/2982), [#3250](https://github.com/google-deepmind/mujoco/pull/3250), [#3559](https://github.com/google-deepmind/mujoco/issues/3559)). Our minimal test gives the right centre of mass on 3.3.2 and from 3.11.0 on, and the right inertia for rotated inertial frames from 3.14.0 on.
+
+The fix does not repair MJCF files that were exported before it. We imported 951 URDF files with a faulty and a fixed version and looked for published MJCF bodies that match the faulty import and not the URDF. Of the files that we could pair with a URDF, these are affected:
+
+| File | Body | Centre of mass off by | Reported |
+|---|---|---|---|
+| Booster T2 with JZ gripper, YS gripper, Revo 2 or Wuji hand | wrist with palm | 92 and 134, 49, 46, 23 and 32 mm | [booster_assets #5](https://github.com/BoosterRobotics/booster_assets/issues/5), fix proposed in [#6](https://github.com/BoosterRobotics/booster_assets/pull/6) |
+| Unitree H2 (`H2_loop.xml`) | wrist with hand, L / R | 50 / 61 mm | [unitree_ros #165](https://github.com/unitreerobotics/unitree_ros/issues/165) |
+| Unitree G1 in `amazon-far/holosoma`, retargeting copy only | wrist with rubber hand, L / R | 34 / 44 mm | no: used for poses, not forces; the copy for dynamics is right. This copy also counts the rubber hands twice (0.17 kg per arm) |
+| Schunk hand in SPIDER, L+R | palm | 12 mm | no: small effect |
+| DG-5F-M, DG-5F-S, DG-3F-M (Tesollo), all 13 files | fingertips | 2 to 14 mm | in [tesollo_model #7](https://github.com/tesollodelto/tesollo_model/pull/7) |
+| Wuji Hand, L+R | fingertips | at most 0.5 mm | no: negligible |
+
+On the Booster T2 the gravity torque at the wrist is off by up to 0.42 N·m. That is close to the whole gravity load there (0.47 N·m) but small next to the 22 N·m joint limit. It matters for gravity compensation and system identification, not for balance.
+
+To check your own export, run `python repro/urdf_merge_check.py model.xml model.urdf`. It needs only NumPy.
 
 ## How to reproduce
 
