@@ -1,0 +1,323 @@
+
+#### allegro right (0, 4, 8)
+
+## third_party/menagerie/wonik_allegro/right_hand.xml | third_party/up/allegro_hand_ros/allegro_hand_description/allegro_hand_description_right.urdf
+  joints 16 / 16, matched 16 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.6445, urdf 0.0000
+  joints that differ: 16
+    ffj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    ffj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    ffj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    ffj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    mfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    mfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    mfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    mfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    rfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    rfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    rfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    rfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    thj0: moved mass 91.15 vs 0.00 g; inertia 5.84e-04 vs 0.00e+00
+    thj1: moved mass 52.89 vs 0.00 g; inertia 4.66e-06 vs 0.00e+00
+    thj2: moved mass 45.68 vs 0.00 g; inertia 1.46e-04 vs 0.00e+00
+    thj3: moved mass 23.18 vs 0.00 g; inertia 1.73e-05 vs 0.00e+00
+
+#### allegro right (8, 4, 0)
+
+## third_party/menagerie/wonik_allegro/right_hand.xml | third_party/up/allegro_hand_ros/allegro_hand_description/allegro_hand_description_right.urdf
+  joints 16 / 16, matched 16 
+  anchors: zero pose max 105.97 mm, random poses 105.97 mm; axes: zero 10.0 deg, random 10.0 deg
+    rfj3: anchor off 105.97 / 105.97 mm
+    ffj3: anchor off 105.97 / 105.97 mm
+    rfj2: anchor off 99.27 / 99.27 mm
+    ffj2: anchor off 99.27 / 99.27 mm
+    ffj1: anchor off 89.86 / 89.86 mm
+    rfj1: anchor off 89.86 / 89.86 mm
+    rfj2: axis off 10.0 deg
+    rfj3: axis off 10.0 deg
+    rfj1: axis off 10.0 deg
+    rfj0: axis off 10.0 deg
+    ffj1: axis off 10.0 deg
+    ffj2: axis off 10.0 deg
+  mass: mjcf 0.6445, urdf 0.0000
+  joints that differ: 16
+    ffj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    ffj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    ffj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    ffj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    mfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    mfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    mfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    mfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    rfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    rfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    rfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    rfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    thj0: moved mass 91.15 vs 0.00 g; inertia 5.84e-04 vs 0.00e+00
+    thj1: moved mass 52.89 vs 0.00 g; inertia 4.66e-06 vs 0.00e+00
+    thj2: moved mass 45.68 vs 0.00 g; inertia 1.46e-04 vs 0.00e+00
+    thj3: moved mass 23.18 vs 0.00 g; inertia 1.73e-05 vs 0.00e+00
+
+#### allegro left (0, 4, 8)
+
+## third_party/menagerie/wonik_allegro/left_hand.xml | third_party/up/allegro_hand_ros/allegro_hand_description/allegro_hand_description_left.urdf
+  joints 16 / 16, matched 16 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.6466, urdf 0.0000
+  joints that differ: 16
+    rfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    rfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    rfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    rfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    mfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    mfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    mfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    mfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    ffj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    ffj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    ffj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    ffj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    thj0: moved mass 92.98 vs 0.00 g; inertia 5.84e-04 vs 0.00e+00
+    thj1: moved mass 52.89 vs 0.00 g; inertia 4.66e-06 vs 0.00e+00
+    thj2: moved mass 45.68 vs 0.00 g; inertia 1.46e-04 vs 0.00e+00
+    thj3: moved mass 23.18 vs 0.00 g; inertia 1.73e-05 vs 0.00e+00
+
+#### allegro left (8, 4, 0)
+
+## third_party/menagerie/wonik_allegro/left_hand.xml | third_party/up/allegro_hand_ros/allegro_hand_description/allegro_hand_description_left.urdf
+  joints 16 / 16, matched 16 
+  anchors: zero pose max 105.97 mm, random poses 105.97 mm; axes: zero 10.0 deg, random 10.0 deg
+    rfj3: anchor off 105.97 / 105.97 mm
+    ffj3: anchor off 105.97 / 105.97 mm
+    rfj2: anchor off 99.27 / 99.27 mm
+    ffj2: anchor off 99.27 / 99.27 mm
+    ffj1: anchor off 89.86 / 89.86 mm
+    rfj1: anchor off 89.86 / 89.86 mm
+    rfj1: axis off 10.0 deg
+    rfj2: axis off 10.0 deg
+    rfj3: axis off 10.0 deg
+    rfj0: axis off 10.0 deg
+    ffj2: axis off 10.0 deg
+    ffj3: axis off 10.0 deg
+  mass: mjcf 0.6466, urdf 0.0000
+  joints that differ: 16
+    rfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    rfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    rfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    rfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    mfj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    mfj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    mfj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    mfj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    ffj0: moved mass 67.33 vs 0.00 g; inertia 5.85e-06 vs 0.00e+00
+    ffj1: moved mass 60.10 vs 0.00 g; inertia 3.14e-04 vs 0.00e+00
+    ffj2: moved mass 32.82 vs 0.00 g; inertia 5.74e-05 vs 0.00e+00
+    ffj3: moved mass 14.36 vs 0.00 g; inertia 5.65e-06 vs 0.00e+00
+    thj0: moved mass 92.98 vs 0.00 g; inertia 5.84e-04 vs 0.00e+00
+    thj1: moved mass 52.89 vs 0.00 g; inertia 4.66e-06 vs 0.00e+00
+    thj2: moved mass 45.68 vs 0.00 g; inertia 1.46e-04 vs 0.00e+00
+    thj3: moved mass 23.18 vs 0.00 g; inertia 1.73e-05 vs 0.00e+00
+  (meshes missing; bodies without declared inertia: ['ability_hand', 'index_prox', 'index_int_dist', 'middle_prox', 'middle_int_dist', 'ring_prox', 'ring_int_dist', 'pinky_prox', 'pinky_int_dist', 'thumb_metacarp', 'thumb_mcp'])
+['base joint', 'index_mcp', 'index_pip', 'middle_mcp', 'middle_pip', 'ring_mcp', 'ring_pip', 'pinky_mcp', 'pinky_pip', 'thumb_cmc', 'thumb_mcp'] ['index_q1', 'index_q2', 'middle_q1', 'middle_q2', 'ring_q1', 'ring_q2', 'pinky_q1', 'pinky_q2', 'thumb_q1', 'thumb_q2']
+  (meshes missing; bodies without declared inertia: ['ability_hand', 'index_prox', 'index_int_dist', 'middle_prox', 'middle_int_dist', 'ring_prox', 'ring_int_dist', 'pinky_prox', 'pinky_int_dist', 'thumb_metacarp', 'thumb_mcp'])
+
+## third_party/up/ability-hand-api/python/ah_simulators/mujoco_xml/hands/abh_left_large.xml | third_party/up/ability-hand-api/URDF/ability_hand_left_large.urdf
+  joints 10 / 10, matched 10 
+  anchors: zero pose max 0.66 mm, random poses 0.68 mm; axes: zero 0.2 deg, random 0.2 deg
+    middle_pip: anchor off 0.66 / 0.68 mm
+    middle_mcp: anchor off 0.65 / 0.65 mm
+  mass: mjcf 0.0000, urdf 0.4865
+  joints that differ: 10
+    index_mcp: moved mass 0.00 vs 12.36 g; inertia 8.82e-12 vs 2.36e-05
+    index_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    middle_mcp: moved mass 0.00 vs 12.36 g; inertia 8.16e-12 vs 2.36e-05
+    middle_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    ring_mcp: moved mass 0.00 vs 12.36 g; inertia 8.20e-12 vs 2.36e-05
+    ring_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    pinky_mcp: moved mass 0.00 vs 12.36 g; inertia 8.96e-12 vs 2.15e-05
+    pinky_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 2.36e-06
+    thumb_cmc: range [-2.09  0.  ] vs [-1.740 0.000]; moved mass 0.00 vs 62.00 g; inertia 5.89e-12 vs 2.10e-04
+    thumb_mcp: range [0.   1.91] vs [0.000 1.740]; moved mass 0.00 vs 60.00 g; inertia 1.77e-12 vs 7.40e-05
+  coupled joints: mjcf 0, urdf 4, differ 4
+    index_q2: None vs ('index_q1', (0.0, 1.05851325))
+    middle_q2: None vs ('middle_q1', (0.0, 1.05851325))
+    pinky_q2: None vs ('pinky_q1', (0.0, 1.05851325))
+    ring_q2: None vs ('ring_q1', (0.0, 1.05851325))
+  (meshes missing; bodies without declared inertia: ['ability_hand', 'index_prox', 'index_int_dist', 'middle_prox', 'middle_int_dist', 'ring_prox', 'ring_int_dist', 'pinky_prox', 'pinky_int_dist', 'thumb_metacarp', 'thumb_mcp'])
+
+## third_party/up/ability-hand-api/python/ah_simulators/mujoco_xml/hands/abh_left_small.xml | third_party/up/ability-hand-api/URDF/ability_hand_left_small.urdf
+  joints 10 / 10, matched 10 
+  anchors: zero pose max 0.66 mm, random poses 0.68 mm; axes: zero 0.2 deg, random 0.2 deg
+    middle_pip: anchor off 0.66 / 0.68 mm
+    middle_mcp: anchor off 0.65 / 0.65 mm
+  mass: mjcf 0.0000, urdf 0.4865
+  joints that differ: 10
+    index_mcp: moved mass 0.00 vs 12.36 g; inertia 8.82e-12 vs 2.36e-05
+    index_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    middle_mcp: moved mass 0.00 vs 12.36 g; inertia 8.16e-12 vs 2.36e-05
+    middle_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    ring_mcp: moved mass 0.00 vs 12.36 g; inertia 8.20e-12 vs 2.36e-05
+    ring_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    pinky_mcp: moved mass 0.00 vs 12.36 g; inertia 8.96e-12 vs 2.15e-05
+    pinky_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 2.36e-06
+    thumb_cmc: range [-2.09  0.  ] vs [-1.740 0.000]; moved mass 0.00 vs 62.00 g; inertia 5.89e-12 vs 2.10e-04
+    thumb_mcp: range [0.   1.91] vs [0.000 1.740]; moved mass 0.00 vs 60.00 g; inertia 1.77e-12 vs 7.40e-05
+  coupled joints: mjcf 0, urdf 4, differ 4
+    index_q2: None vs ('index_q1', (0.0, 1.05851325))
+    middle_q2: None vs ('middle_q1', (0.0, 1.05851325))
+    pinky_q2: None vs ('pinky_q1', (0.0, 1.05851325))
+    ring_q2: None vs ('ring_q1', (0.0, 1.05851325))
+  (meshes missing; bodies without declared inertia: ['ability_hand', 'index_prox', 'index_int_dist', 'middle_prox', 'middle_int_dist', 'ring_prox', 'ring_int_dist', 'pinky_prox', 'pinky_int_dist', 'thumb_metacarp', 'thumb_mcp'])
+
+## third_party/up/ability-hand-api/python/ah_simulators/mujoco_xml/hands/abh_right_large.xml | third_party/up/ability-hand-api/URDF/ability_hand_right_large.urdf
+  joints 10 / 10, matched 10 
+  anchors: zero pose max 0.66 mm, random poses 0.66 mm; axes: zero 0.1 deg, random 0.1 deg
+    middle_pip: anchor off 0.66 / 0.66 mm
+    middle_mcp: anchor off 0.64 / 0.64 mm
+  mass: mjcf 0.0000, urdf 0.4865
+  joints that differ: 10
+    index_mcp: moved mass 0.00 vs 12.36 g; inertia 8.82e-12 vs 2.36e-05
+    index_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    middle_mcp: moved mass 0.00 vs 12.36 g; inertia 8.16e-12 vs 2.36e-05
+    middle_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    ring_mcp: moved mass 0.00 vs 12.36 g; inertia 8.20e-12 vs 2.36e-05
+    ring_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    pinky_mcp: moved mass 0.00 vs 12.36 g; inertia 8.96e-12 vs 2.15e-05
+    pinky_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 2.36e-06
+    thumb_cmc: range [-2.09  0.  ] vs [-1.740 0.000]; moved mass 0.00 vs 62.00 g; inertia 5.89e-12 vs 2.10e-04
+    thumb_mcp: range [0.   1.91] vs [0.000 1.740]; moved mass 0.00 vs 60.00 g; inertia 1.77e-12 vs 7.40e-05
+  coupled joints: mjcf 0, urdf 4, differ 4
+    index_q2: None vs ('index_q1', (0.0, 1.05851325))
+    middle_q2: None vs ('middle_q1', (0.0, 1.05851325))
+    pinky_q2: None vs ('pinky_q1', (0.0, 1.05851325))
+    ring_q2: None vs ('ring_q1', (0.0, 1.05851325))
+  (meshes missing; bodies without declared inertia: ['ability_hand', 'index_prox', 'index_int_dist', 'middle_prox', 'middle_int_dist', 'ring_prox', 'ring_int_dist', 'pinky_prox', 'pinky_int_dist', 'thumb_metacarp', 'thumb_mcp'])
+
+## third_party/up/ability-hand-api/python/ah_simulators/mujoco_xml/hands/abh_right_small.xml | third_party/up/ability-hand-api/URDF/ability_hand_right_small.urdf
+  joints 10 / 10, matched 10 
+  anchors: zero pose max 0.66 mm, random poses 0.66 mm; axes: zero 0.1 deg, random 0.1 deg
+    middle_pip: anchor off 0.66 / 0.66 mm
+    middle_mcp: anchor off 0.64 / 0.64 mm
+  mass: mjcf 0.0000, urdf 0.4865
+  joints that differ: 10
+    index_mcp: moved mass 0.00 vs 12.36 g; inertia 8.82e-12 vs 2.36e-05
+    index_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    middle_mcp: moved mass 0.00 vs 12.36 g; inertia 8.16e-12 vs 2.36e-05
+    middle_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    ring_mcp: moved mass 0.00 vs 12.36 g; inertia 8.20e-12 vs 2.36e-05
+    ring_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 3.13e-06
+    pinky_mcp: moved mass 0.00 vs 12.36 g; inertia 8.96e-12 vs 2.15e-05
+    pinky_pip: range [0.766 2.61 ] vs [0.000 1.844]; moved mass 0.00 vs 6.00 g; inertia 2.49e-12 vs 2.36e-06
+    thumb_cmc: range [-2.09  0.  ] vs [-1.740 0.000]; moved mass 0.00 vs 62.00 g; inertia 5.89e-12 vs 2.10e-04
+    thumb_mcp: range [0.   1.91] vs [0.000 1.740]; moved mass 0.00 vs 60.00 g; inertia 1.77e-12 vs 7.40e-05
+  coupled joints: mjcf 0, urdf 4, differ 4
+    index_q2: None vs ('index_q1', (0.0, 1.05851325))
+    middle_q2: None vs ('middle_q1', (0.0, 1.05851325))
+    pinky_q2: None vs ('pinky_q1', (0.0, 1.05851325))
+    ring_q2: None vs ('ring_q1', (0.0, 1.05851325))
+
+## work/tesollo/r/dg3fm/dg3f_m.xml | work/tesollo/r/dg3fm/dg3f_m.urdf
+  joints 12 / 12, matched 12 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.5153, urdf 1.0012
+  joints that differ: 12
+    j_dg_1_1: inertia 4.96e-04 vs 5.80e-04
+    j_dg_1_2: inertia 1.45e-04 vs 9.85e-05
+    j_dg_1_3: inertia 2.37e-04 vs 2.84e-04
+    j_dg_1_4: inertia 3.36e-05 vs 4.36e-05
+    j_dg_2_1: inertia 4.63e-04 vs 5.80e-04
+    j_dg_2_2: inertia 8.46e-05 vs 9.85e-05
+    j_dg_2_3: inertia 2.15e-04 vs 2.84e-04
+    j_dg_2_4: inertia 3.00e-05 vs 4.36e-05
+    j_dg_3_1: inertia 4.63e-04 vs 5.80e-04
+    j_dg_3_2: inertia 8.46e-05 vs 9.85e-05
+    j_dg_3_3: inertia 2.15e-04 vs 2.84e-04
+    j_dg_3_4: inertia 3.00e-05 vs 4.36e-05
+
+## work/tesollo/r/dg5f/dg5f_left.xml | work/tesollo/r/dg5f/dg5f_left.urdf
+  joints 20 / 20, matched 0 only mjcf ['joing_1_1', 'joing_1_2', 'joing_1_3', 'joing_1_4', 'joing_2_1', 'joing_2_2', 'joing_2_3', 'joing_2_4'] only urdf ['joint_1_1', 'joint_1_2', 'joint_1_3', 'joint_1_4', 'joint_2_1', 'joint_2_2', 'joint_2_3', 'joint_2_4']
+
+## work/tesollo/r/dg5f/dg5f_right.xml | work/tesollo/r/dg5f/dg5f_right.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.8128, urdf 1.7735
+  joints that differ: 6
+    joint_1_3: inertia 1.92e-04 vs 2.25e-04
+    joint_1_4: inertia 3.22e-05 vs 3.71e-05
+    joint_2_4: inertia 1.14e-05 vs 1.65e-05
+    joint_3_4: inertia 1.14e-05 vs 1.65e-05
+    joint_4_4: inertia 1.14e-05 vs 1.65e-05
+    joint_5_4: inertia 2.79e-05 vs 3.71e-05
+
+## work/tesollo/r/dg5f/dg5f_left_short.xml | work/tesollo/r/dg5f/dg5f_left_short.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.8128, urdf 1.5700
+  joints that differ: 6
+    joing_1_3: inertia 1.92e-04 vs 2.25e-04
+    joing_1_4: inertia 3.22e-05 vs 3.71e-05
+    joing_2_4: inertia 1.14e-05 vs 1.65e-05
+    joing_3_4: inertia 1.14e-05 vs 1.65e-05
+    joing_4_4: inertia 1.14e-05 vs 1.65e-05
+    joing_5_4: inertia 2.79e-05 vs 3.71e-05
+
+## work/tesollo/r/dg5f/dg5f_right_short.xml | work/tesollo/r/dg5f/dg5f_right_short.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.8128, urdf 1.5700
+  joints that differ: 6
+    joint_1_3: inertia 1.92e-04 vs 2.25e-04
+    joint_1_4: inertia 3.22e-05 vs 3.71e-05
+    joint_2_4: inertia 1.14e-05 vs 1.65e-05
+    joint_3_4: inertia 1.14e-05 vs 1.65e-05
+    joint_4_4: inertia 1.14e-05 vs 1.65e-05
+    joint_5_4: inertia 2.79e-05 vs 3.71e-05
+
+## work/tesollo/r/dg5fs/dg5fs_left.xml | work/tesollo/r/dg5fs/dg5fs_left.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.5266, urdf 1.0468
+  joints that differ: 0
+
+## work/tesollo/r/dg5fs/dg5fs_left_w_mount.xml | work/tesollo/r/dg5fs/dg5fs_left_w_mount.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.5266, urdf 1.1581
+  joints that differ: 0
+
+## work/tesollo/r/dg5fs/dg5fs_right.xml | work/tesollo/r/dg5fs/dg5fs_right.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.5266, urdf 1.0468
+  joints that differ: 0
+
+## work/tesollo/r/dg5fs/dg5fs_right_w_mount.xml | work/tesollo/r/dg5fs/dg5fs_right_w_mount.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.5266, urdf 1.1581
+  joints that differ: 0
+
+## work/tesollo/r/dg5fs/dg5fs_15dof_left.xml | work/tesollo/r/dg5fs/dg5fs_15dof_left.urdf
+  joints 15 / 15, matched 15 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.4566, urdf 0.9768
+  joints that differ: 0
+
+## work/tesollo/r/dg5fs/dg5fs_15dof_left_w_mount.xml | work/tesollo/r/dg5fs/dg5fs_15dof_left_w_mount.urdf
+  joints 15 / 15, matched 15 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.4566, urdf 1.0882
+  joints that differ: 0
+
+## work/tesollo/r/dg5fs/dg5fs_15dof_right.xml | work/tesollo/r/dg5fs/dg5fs_15dof_right.urdf
+  joints 15 / 15, matched 15 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.4566, urdf 0.9768
+  joints that differ: 0
+
+## work/tesollo/r/dg5fs/dg5fs_15dof_right_w_mount.xml | work/tesollo/r/dg5fs/dg5fs_15dof_right_w_mount.urdf
+  joints 15 / 15, matched 15 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.4566, urdf 1.0882
+  joints that differ: 0

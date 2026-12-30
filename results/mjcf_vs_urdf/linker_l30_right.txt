@@ -1,0 +1,7 @@
+
+## third_party/up/linker-sim-assets/hands/l30/l30_right.xml | third_party/up/linker-sim-assets/hands/l30/l30_right.urdf
+  joints 21 / 21, matched 21 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 1.2658, urdf 1.2658
+  joints that differ: 0
+  coupled joints: mjcf 4, urdf 4, differ 0

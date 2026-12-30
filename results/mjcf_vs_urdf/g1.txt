@@ -1,0 +1,14 @@
+
+## third_party/up/unitree_ros/robots/g1_description/g1_29dof_with_hand_rev_1_0.xml | third_party/up/unitree_ros/robots/g1_description/g1_29dof_with_hand_rev_1_0.urdf
+  joints 43 / 43, matched 43 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 34.3942, urdf 34.3942
+  joints that differ: 8
+    left_ankle_pitch_joint: force 50 vs effort 35
+    left_ankle_roll_joint: force 50 vs effort 35
+    right_ankle_pitch_joint: force 50 vs effort 35
+    right_ankle_roll_joint: force 50 vs effort 35
+    waist_roll_joint: force 50 vs effort 35
+    waist_pitch_joint: force 50 vs effort 35
+    left_hand_thumb_1_joint: range [-0.724  1.047] vs [-0.611 1.047]
+    right_hand_thumb_1_joint: range [-1.047  0.724] vs [-1.047 0.611]

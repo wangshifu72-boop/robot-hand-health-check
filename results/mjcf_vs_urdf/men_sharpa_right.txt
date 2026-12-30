@@ -1,0 +1,9 @@
+
+## third_party/menagerie/sharpa_wave/right_hand.xml | third_party/up/sharpa-urdf-usd-xml/wave_01/right_sharpa_wave/right_sharpa_wave.urdf
+  joints 22 / 22, matched 22 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 1.3151, urdf 1.2433
+  joints that differ: 3
+    right_thumb_mcp_fe: moved mass 40.84 vs 38.84 g
+    right_thumb_mcp_aa: moved mass 40.76 vs 38.76 g
+    right_thumb_ip: moved mass 9.98 vs 7.98 g

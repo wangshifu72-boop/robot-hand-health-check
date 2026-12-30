@@ -1,0 +1,4 @@
+  (meshes missing; bodies without declared inertia: ['ability_hand', 'index_prox', 'index_int_dist', 'middle_prox', 'middle_int_dist', 'ring_prox', 'ring_int_dist', 'pinky_prox', 'pinky_int_dist', 'thumb_metacarp', 'thumb_mcp'])
+
+## third_party/up/ability-hand-api/python/ah_simulators/mujoco_xml/hands/abh_left_large.xml | third_party/up/ability-hand-api/URDF/ability_hand_left_large.urdf
+  joints 10 / 10, matched 0 only mjcf ['index_mcp', 'index_pip', 'middle_mcp', 'middle_pip', 'ring_mcp', 'ring_pip', 'pinky_mcp', 'pinky_pip'] only urdf ['index_q1', 'index_q2', 'middle_q1', 'middle_q2', 'ring_q1', 'ring_q2', 'pinky_q1', 'pinky_q2']

@@ -1,0 +1,8 @@
+  (meshes missing; bodies without declared inertia: [])
+
+## third_party/up/sharpa-urdf-usd-xml/wave_01/right_sharpa_wave/right_sharpa_wave_with_wrist.xml | third_party/up/sharpa-urdf-usd-xml/wave_01/right_sharpa_wave/right_sharpa_wave_with_wrist.urdf
+  joints 22 / 22, matched 22 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 1.2457, urdf 1.2938
+  joints that differ: 1
+    right_thumb_mcp_fe: moved mass 41.26 vs 38.84 g

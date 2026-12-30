@@ -1,0 +1,7 @@
+  (meshes missing; bodies without declared inertia: [])
+
+## work/ut/robots~as2_description~as2.xml | work/ut/robots~as2_description~urdf~as2.urdf
+  joints 12 / 12, matched 12 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 17.6400, urdf 17.6400
+  joints that differ: 0

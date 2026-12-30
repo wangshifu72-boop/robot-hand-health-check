@@ -1,0 +1,7 @@
+  (meshes missing; bodies without declared inertia: ['torso_FTX_front_link', 'torso_FTX_back_link', 'head_cam_sensor_link_L', 'head_cam_sensor_link_R'])
+
+## third_party/up/sharpa-urdf-usd-xml/d01/ha2.0/d01-w-w01/mjcf/D01W-W01-T5-WF-FTX-01.xml | third_party/up/sharpa-urdf-usd-xml/d01/ha2.0/d01-w-w01/urdf/D01W-W01-T5-WF-FTX-01.urdf
+  joints 75 / 75, matched 75 
+  anchors: zero pose max 0.01 mm, random poses 0.03 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 106.4832, urdf 106.4832
+  joints that differ: 0

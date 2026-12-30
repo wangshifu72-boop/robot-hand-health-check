@@ -1,0 +1,7 @@
+  (meshes missing; bodies without declared inertia: [])
+
+## work/ut/robots~h1_2_description~h1_2_handless.xml | work/ut/robots~h1_2_description~h1_2_handless.urdf
+  joints 27 / 27, matched 27 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 66.9840, urdf 66.9840
+  joints that differ: 0

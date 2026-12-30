@@ -25,6 +25,7 @@ Repositories and commits used. Checked on 30 December 2026. No model files are r
 | third_party/up/linkerurdf (URDF only) | https://github.com/linker-bot/linkerhand-urdf | 49f2602 | 2026-10-20 | Apache License |
 | third_party/up/isaacgymenvs (URDF/XML only) | https://github.com/isaac-sim/IsaacGymEnvs | aeed298 | 2023-10-18 | BSD 3-Clause License |
 | third_party/up/spider (URDF/XML only; non-commercial licence) | https://github.com/facebookresearch/spider | 1d607af | 2026-11-17 | CC-by-NC License |
+| third_party/up4/aero (URDF only) | https://github.com/TetherIA/aero-hand-open | 7bb2f23 | 2026-09-15 | Apache License |
 | third_party/tools/jointsweep | https://github.com/cine1052rene/jointsweep | 31979d06099e | 2026-09-28 | Apache License |
 | third_party/up3/bench2dex (URDF/XML only) | https://github.com/Bench2Dex/Bench2Dex | cb534c1 | 2026-12-20 | none found |
 | third_party/up3/dexmachina (URDF/XML only) | https://github.com/MandiZhao/dexmachina | adae5bf | 2026-03-22 | MIT License |

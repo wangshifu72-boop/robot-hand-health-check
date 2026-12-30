@@ -1,0 +1,7 @@
+  (meshes missing; bodies without declared inertia: [])
+
+## third_party/up/sharpa-urdf-usd-xml/d01/ha1.2/d01-w/mjcf/NTH-HA1.xml | third_party/up/sharpa-urdf-usd-xml/d01/ha1.2/d01-w/urdf/D01-W-HA1.2-W01.urdf
+  joints 79 / 79, matched 79 
+  anchors: zero pose max 0.01 mm, random poses 0.03 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 106.5572, urdf 106.5572
+  joints that differ: 0

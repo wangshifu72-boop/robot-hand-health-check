@@ -1,0 +1,23 @@
+
+## third_party/up/orcahand_description/v2/scene_right.xml | third_party/up/orcahand_description/v2/models/urdf/orcahand_right.urdf
+  joints 17 / 17, matched 17 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 1.1253, urdf 1.1253
+  joints that differ: 17
+    right_wrist: force 1 vs effort 100
+    right_thumb_cmc: force 1 vs effort 100
+    right_thumb_abd: force 1 vs effort 100
+    right_thumb_mcp: force 1 vs effort 100
+    right_thumb_dip: force 1 vs effort 100
+    right_index_abd: force 1 vs effort 100
+    right_index_mcp: force 1 vs effort 100
+    right_index_pip: force 1 vs effort 100
+    right_middle_abd: force 1 vs effort 100
+    right_middle_mcp: force 1 vs effort 100
+    right_middle_pip: force 1 vs effort 100
+    right_ring_abd: force 1 vs effort 100
+    right_ring_mcp: force 1 vs effort 100
+    right_ring_pip: force 1 vs effort 100
+    right_pinky_abd: force 1 vs effort 100
+    right_pinky_mcp: force 1 vs effort 100
+    right_pinky_pip: force 1 vs effort 100

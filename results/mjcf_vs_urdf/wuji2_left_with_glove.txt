@@ -1,0 +1,6 @@
+
+## third_party/up/wuji-description/hand2/hand2_3/body/mjcf/left_with_glove.xml | third_party/up/wuji-description/hand2/hand2_3/body/urdf/left_with_glove.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.7832, urdf 0.7832
+  joints that differ: 0

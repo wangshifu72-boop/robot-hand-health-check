@@ -45,6 +45,28 @@ These got a shorter check, so the columns differ. A cell says "not run" where a 
 | Shadow Hand (Gymnasium-Robotics) | none; 3.1 mm at the thumb base if the wrist joints are removed, and THJ4 then stops at -0.78 instead of 1.05 rad | 5.0 kg | as shipped: same motion on 3.5.0, 3.9.0, 3.17.0 and 4.2.0. **Without the wrist joints, 11 of 73 test runs diverge on 3.9.0, even when the hand is only holding still.** Excluding contact between `palm` and `thbase` removes this on every version tested | Pass as shipped; note for fixed-wrist use |
 | Ability Hand copies (dex-urdf, ManiSkill) | not run | **finger link inertias are 100 times the maker's old values, digit for digit.** Probably done on purpose for stability, but not documented | no visible effect with a stiff position drive; clear effect with a weak drive or none | Question to the maintainers |
 
+## MJCF compared with the URDF of the same hand
+
+`scripts/mjcf_vs_urdf.py` compares two files joint by joint: joint positions and axes at 30 random poses, ranges, force limits, moved mass, inertia and coupled joints.
+
+| Hand | Compared with | Result |
+|---|---|---|
+| Linker L20 Lite, L25, L30, L6, O6, O30, L+R | maker's URDF | identical |
+| Wuji Hand 2.3, L+R, also with cover and with glove | maker's URDF | identical |
+| ORCA v2, L+R | maker's URDF | identical, except that the URDF effort limit is 100 N·m everywhere, probably a placeholder; the MJCF has 1 N·m |
+| Sharpa Wave, L+R (maker and Menagerie) | maker's URDF | same kinematics and limits; thumb mass differs by 2 g; the palm is up to 6% lighter or heavier, depending on the mounting parts that are included |
+| Shadow Hand E3M5, L+R (Menagerie) | maker's xacro | same kinematics, ranges and masses; most force limits are half of the URDF effort values |
+| Allegro, L+R (Menagerie) | Allegro ROS URDF | same kinematics and ranges; that URDF has no masses |
+| Aero Hand Open, L+R (Menagerie) | maker's current URDF | thumb joints up to 4 mm and 2° apart and masses differ; the two files come from different revisions |
+| Ability Hand, L+R (PSYONIC) | maker's URDF | second finger joints start 2 to 5° further bent in the MJCF; thumb ranges 10 to 20° wider |
+| DG-5F-S (Tesollo) | maker's URDF | identical for all moving links |
+| DG-5F-M and DG-3F-M (Tesollo) | maker's URDF | same kinematics and masses; fingertip centre of mass up to 12 mm apart, small effect |
+| DexHand021, L+R (DexRobot) | maker's URDF | spread joints `joint2_1` and `joint4_1` reach 0.3 rad in the MJCF and 0.6 in the URDF; the MJCF was corrected on purpose |
+
+**Unitree robots with hands.** The files of the same robot disagree in several places: finger joints that are coupled in the URDF have independent motors in the MJCF (H1, H1_2), the Dex3-1 thumb limit is 0.724 against 0.611 rad (G1), and the FTP hand base weighs 3.02 kg on the H1_2 and 0.62 kg on the G1. Robot-level differences are listed in [unitree_ros #165](https://github.com/unitreerobotics/unitree_ros/issues/165).
+
+`scripts/gyration.py` looks for links whose mass and inertia do not fit together. It read 1239 URDF and MJCF files. Most hits are placeholder values in objects and grippers. The two worth reporting were the Unitree B2 head (100 kg) and the FTP hand above.
+
 **Not checked, because no licence was found:** AgiBot OmniHand (`AgibotTech/agilink_omnihand_description`) and RobotEra XHand1 Pro (`roboterax/xhand1pro`).
 
 ## How to reproduce

@@ -1,0 +1,7 @@
+
+## third_party/up/linker-sim-assets/hands/l20lite/l20lite_right.xml | third_party/up/linker-sim-assets/hands/l20lite/l20lite_right.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.2273, urdf 0.2273
+  joints that differ: 0
+  coupled joints: mjcf 10, urdf 10, differ 0

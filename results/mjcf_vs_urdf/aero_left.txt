@@ -1,0 +1,37 @@
+
+## third_party/menagerie/tetheria_aero_hand_open/left_hand.xml | third_party/up4/aero/left.urdf
+  joints 16 / 16, matched 16 
+  anchors: zero pose max 6.55 mm, random poses 6.55 mm; axes: zero 2.1 deg, random 2.3 deg
+    thumb_cmc_abd: anchor off 6.55 / 6.55 mm
+    thumb_ip: anchor off 2.45 / 4.27 mm
+    thumb_mcp: anchor off 1.70 / 3.35 mm
+    thumb_cmc_flex: anchor off 1.74 / 2.49 mm
+    index_dip: anchor off 0.54 / 1.49 mm
+    pinky_dip: anchor off 0.78 / 1.39 mm
+    thumb_ip: axis off 2.1 deg
+    thumb_cmc_flex: axis off 2.1 deg
+    thumb_mcp: axis off 2.1 deg
+  mass: mjcf 0.4467, urdf 0.3785
+  joints that differ: 16
+    index_mcp_flex: moved mass 11.47 vs 12.19 g; inertia 2.81e-05 vs 2.37e-05
+    index_pip: moved mass 5.47 vs 4.99 g; inertia 3.83e-06 vs 2.66e-06
+    index_dip: moved mass 3.09 vs 2.23 g; inertia 5.28e-07 vs 3.19e-07
+    middle_mcp_flex: moved mass 11.47 vs 12.19 g; inertia 2.81e-05 vs 2.37e-05
+    middle_pip: moved mass 5.47 vs 4.99 g; inertia 3.83e-06 vs 2.66e-06
+    middle_dip: moved mass 3.09 vs 2.23 g; inertia 5.28e-07 vs 3.19e-07
+    ring_mcp_flex: moved mass 11.47 vs 12.19 g; inertia 2.81e-05 vs 2.37e-05
+    ring_pip: moved mass 5.47 vs 4.99 g; inertia 3.83e-06 vs 2.66e-06
+    ring_dip: moved mass 3.09 vs 2.23 g; inertia 5.28e-07 vs 3.19e-07
+    pinky_mcp_flex: moved mass 11.47 vs 12.19 g; inertia 2.81e-05 vs 2.37e-05
+    pinky_pip: moved mass 5.47 vs 4.99 g; inertia 3.83e-06 vs 2.66e-06
+    pinky_dip: moved mass 3.09 vs 2.23 g; inertia 5.28e-07 vs 3.19e-07
+    thumb_cmc_abd: moved mass 31.88 vs 26.12 g; inertia 1.11e-04 vs 7.72e-05; ctrlrange [-0.1   1.75] vs joint range [0.    1.745]
+    thumb_cmc_flex: moved mass 22.94 vs 17.79 g; inertia 6.23e-05 vs 4.13e-05
+    thumb_mcp: moved mass 12.67 vs 9.58 g; inertia 1.51e-05 vs 8.93e-06
+    thumb_ip: moved mass 6.93 vs 4.11 g; inertia 1.81e-06 vs 9.72e-07
+  coupled joints: mjcf 5, urdf 0, differ 5
+    index_pip: ('index_dip', [0.0, 1.0, 0.0, 0.0, 0.0]) vs None
+    middle_pip: ('middle_dip', [0.0, 1.0, 0.0, 0.0, 0.0]) vs None
+    pinky_pip: ('pinky_dip', [0.0, 1.0, 0.0, 0.0, 0.0]) vs None
+    ring_pip: ('ring_dip', [0.0, 1.0, 0.0, 0.0, 0.0]) vs None
+    thumb_mcp: ('thumb_ip', [0.0, 1.0, 0.0, 0.0, 0.0]) vs None

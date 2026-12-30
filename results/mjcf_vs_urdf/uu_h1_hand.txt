@@ -1,0 +1,21 @@
+  (meshes missing; bodies without declared inertia: [])
+
+## work/ut/robots~h1_description~mjcf~h1_with_hand.xml | work/ut/robots~h1_description~urdf~h1_with_hand.urdf
+  joints 45 / 45, matched 45 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 52.2653, urdf 55.4126
+  joints that differ: 1
+    torso_joint: moved mass 25229.29 vs 28376.59 g
+  coupled joints: mjcf 0, urdf 12, differ 12
+    l_index_intermediate_joint: None vs ('l_index_proximal_joint', (0.0, 1.0))
+    l_middle_intermediate_joint: None vs ('l_middle_proximal_joint', (0.0, 1.0))
+    l_pinky_intermediate_joint: None vs ('l_pinky_proximal_joint', (0.0, 1.0))
+    l_ring_intermediate_joint: None vs ('l_ring_proximal_joint', (0.0, 1.0))
+    l_thumb_distal_joint: None vs ('l_thumb_proximal_pitch_joint', (0.0, 2.4))
+    l_thumb_intermediate_joint: None vs ('l_thumb_proximal_pitch_joint', (0.0, 1.6))
+    r_index_intermediate_joint: None vs ('r_index_proximal_joint', (0.0, 1.0))
+    r_middle_intermediate_joint: None vs ('r_middle_proximal_joint', (0.0, 1.0))
+    r_pinky_intermediate_joint: None vs ('r_pinky_proximal_joint', (0.0, 1.0))
+    r_ring_intermediate_joint: None vs ('r_ring_proximal_joint', (0.0, 1.0))
+    r_thumb_distal_joint: None vs ('r_thumb_proximal_pitch_joint', (0.0, 2.4))
+    r_thumb_intermediate_joint: None vs ('r_thumb_proximal_pitch_joint', (0.0, 1.6))

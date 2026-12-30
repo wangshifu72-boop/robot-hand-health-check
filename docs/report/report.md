@@ -14,7 +14,7 @@ Many robot-learning results rest on public simulation models of robot hands. A m
 - **The second batch added three faults:** a hand that weighs five times as much as its twin, a converter that adds 1.2 kg to a hand, and a file that newer MuJoCo versions refuse to load (Section 4).
 - **Nine of the 15 models had no fault we would report.** Two of them get stuck finger joints if the user fixes the palm to the world, and one has almost no collision shapes and could not be tested for contact.
 
-All results are from simulation. We did not compare any model with a real hand. Seven of the faults have been reported to the maintainers: mujoco_menagerie issues 426 and 427, tesollo_model issue 6, dexrobot_mujoco issue 4, robosuite issue 902, brainco-description issue 8 and unitree_ros issue 164. Tesollo has reproduced its fault on all 13 files. The other maintainers had not replied when this was written, and one patch has been submitted (tesollo_model pull request 7).
+All results are from simulation. We did not compare any model with a real hand. Most of the faults have been reported to the maintainers: mujoco_menagerie issues 426 and 427, tesollo_model issue 6, dexrobot_mujoco issue 4, robosuite issue 902, brainco-description issue 8 and unitree_ros issues 164 and 165. Tesollo has reproduced its fault on all 13 files. The other maintainers had not replied when this was written, and one patch has been submitted (tesollo_model pull request 7).
 
 ## 1. What we checked
 
@@ -137,7 +137,11 @@ Here we mainly compared files that should agree: the left hand with the right, a
 
 **Shadow Hand in Gymnasium-Robotics, with the wrist joints removed.** The file as shipped passes. If a user removes the two wrist joints, the thumb base starts 3.1 mm inside the palm. On MuJoCo 3.9.0, 11 of 73 runs then diverge, one of them with no command at all. On 3.17.0, 4.0.1 and 4.2.0 nothing diverges, but peak joint speeds are about four times higher (37 instead of 10 rad/s). Excluding contact between the palm and the thumb base removes both effects on all versions we tested.
 
-**Smaller points.** The MuJoCo files of the Unitree G1 with hands still have an old thumb limit that is 6.5° too wide. In dex-urdf and ManiSkill, the finger inertias of the Ability Hand are 100 times the maker's 2023 values. This looks like a deliberate change for stability, but it is not documented. It has no visible effect with a stiff position controller and a clear one with a weak controller.
+**Unitree URDF and MuJoCo files.** Several files of the same robot disagree, mostly because a later commit changed only the URDF. The G1 ankle and waist torque limits are 50 N·m in the MuJoCo files and 35 N·m in the URDFs. The H1 weighs 51.6 kg in one file and 59.3 kg in the other. On the H1 and H1_2 with hands, 12 finger joints follow other joints in the URDF but have their own motors in the MuJoCo file. One B2 URDF has a head of 100 kg. We do not know which values are right in every case.
+
+**MuJoCo file against URDF.** We compared 11 groups of hands with the maker's URDF, joint by joint. The Linker, Wuji and DG-5F-S files are identical for all moving links, and the Shadow Hand in Menagerie matches the maker's kinematics, ranges and masses. The remaining differences are small and are listed in `docs/health_table.md`.
+
+**Smaller points.** In dex-urdf and ManiSkill, the finger inertias of the Ability Hand are 100 times the maker's 2023 values. This looks like a deliberate change for stability, but it is not documented. It has no visible effect with a stiff position controller and a clear one with a weak controller.
 
 ## 5. What existing tools find
 

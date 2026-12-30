@@ -1,0 +1,8 @@
+
+## third_party/up/dexrobot_mujoco/dexrobot_mujoco/models/dexhand021_left.xml | third_party/up/dexhand021_left.urdf
+  joints 20 / 20, matched 20 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 2.4591, urdf 1.0129
+  joints that differ: 2
+    l_f_joint2_1: range [0.  0.3] vs [0.000 0.600]
+    l_f_joint4_1: range [0.  0.3] vs [0.000 0.600]

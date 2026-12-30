@@ -1,0 +1,25 @@
+  (meshes missing; bodies without declared inertia: [])
+
+## work/ut/robots~h1_description~mjcf~h1.xml | work/ut/robots~h1_description~urdf~h1.urdf
+  joints 19 / 19, matched 19 
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 51.6499, urdf 59.3380
+  joints that differ: 18
+    left_hip_yaw_joint: moved mass 10901.45 vs 14182.00 g; inertia 1.04e-01 vs 1.39e-01
+    left_hip_roll_joint: moved mass 8657.45 vs 11217.00 g; inertia 1.08e+00 vs 1.59e+00
+    left_hip_pitch_joint: moved mass 6425.45 vs 8502.00 g; inertia 1.02e+00 vs 1.51e+00
+    left_knee_joint: moved mass 2273.45 vs 3549.00 g; inertia 1.60e-01 vs 2.29e-01
+    left_ankle_joint: moved mass 552.45 vs 725.00 g
+    right_hip_yaw_joint: moved mass 10901.45 vs 14182.00 g; inertia 1.04e-01 vs 1.39e-01
+    right_hip_roll_joint: moved mass 8657.45 vs 11217.00 g; inertia 1.08e+00 vs 1.59e+00
+    right_hip_pitch_joint: moved mass 6425.45 vs 8502.00 g; inertia 1.02e+00 vs 1.51e+00
+    right_knee_joint: moved mass 2273.45 vs 3549.00 g; inertia 1.60e-01 vs 2.29e-01
+    right_ankle_joint: moved mass 552.45 vs 725.00 g
+    left_shoulder_pitch_joint: moved mass 3334.00 vs 3601.00 g
+    left_shoulder_roll_joint: moved mass 2301.00 vs 2459.00 g
+    left_shoulder_yaw_joint: moved mass 1508.00 vs 1607.00 g
+    left_elbow_joint: moved mass 669.00 vs 745.00 g
+    right_shoulder_pitch_joint: moved mass 3334.00 vs 3601.00 g
+    right_shoulder_roll_joint: moved mass 2301.00 vs 2459.00 g
+    right_shoulder_yaw_joint: moved mass 1508.00 vs 1607.00 g
+    right_elbow_joint: moved mass 669.00 vs 745.00 g

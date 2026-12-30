@@ -18,6 +18,7 @@ Public simulation models of robot hands can load without a warning and still giv
 | Fourier hand (robosuite) | right hand 6.0 kg, left hand 1.2 kg | [robosuite #902](https://github.com/ARISE-Initiative/robosuite/issues/902) |
 | Revo 3 (BrainCo) | the URDF converter adds about 1.2 kg | [brainco-description #8](https://github.com/BrainCoTech/brainco-description/issues/8) |
 | Dex5-S left (Unitree) | recent MuJoCo versions refuse to load the URDF | [unitree_ros #164](https://github.com/unitreerobotics/unitree_ros/issues/164) |
+| Several Unitree robots | URDF and MJCF of the same robot disagree: finger coupling, torque limits, masses | [unitree_ros #165](https://github.com/unitreerobotics/unitree_ros/issues/165) |
 
 Status on 31 December 2026. The table and report also describe faults that have not been reported yet.
 
@@ -35,7 +36,7 @@ python scripts/scan.py path/to/model.xml out.json
 python scripts/summ.py out.json
 ```
 
-`scan.py` covers what existing checkers do not: whether each actuator can move its joint through the full range, how far joints pass their limits, and what changes when the palm is fixed to the world. For overlaps and general model quality, use [robocad-check](https://github.com/satyamdas03/robocad-check), [mjcf-doctor](https://github.com/hm1399/mjcf-doctor) and [jointsweep](https://github.com/cine1052rene/jointsweep) as well.
+`scan.py` covers what existing checkers do not: whether each actuator can move its joint through the full range, how far joints pass their limits, and what changes when the palm is fixed to the world. `mjcf_vs_urdf.py model.xml model.urdf` compares two files of the same robot joint by joint, and `gyration.py` finds masses that do not fit their inertia. For overlaps and general model quality, use [robocad-check](https://github.com/satyamdas03/robocad-check), [mjcf-doctor](https://github.com/hm1399/mjcf-doctor) and [jointsweep](https://github.com/cine1052rene/jointsweep) as well.
 
 `results/` has the raw output for each MuJoCo version. The other files in `scripts/` were written for single questions in the report and expect the folder layout in `docs/SOURCES.md`.
 

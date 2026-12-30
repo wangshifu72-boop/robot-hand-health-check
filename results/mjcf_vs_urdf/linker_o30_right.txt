@@ -1,0 +1,6 @@
+
+## third_party/up/linker-sim-assets/hands/o30/o30_right.xml | third_party/up/linker-sim-assets/hands/o30/o30_right.urdf
+  joints 40 / 20, matched 20 only mjcf ['rh_thumb_distal_pad_sx', 'rh_thumb_distal_pad_sy', 'rh_thumb_distal_pad_tw', 'rh_thumb_distal_pad_n', 'rh_index_distal_pad_sx', 'rh_index_distal_pad_sy', 'rh_index_distal_pad_tw', 'rh_index_distal_pad_n'] only urdf []
+  anchors: zero pose max 0.00 mm, random poses 0.00 mm; axes: zero 0.0 deg, random 0.0 deg
+  mass: mjcf 0.8248, urdf 0.8248
+  joints that differ: 0
