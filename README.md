@@ -3,7 +3,7 @@
 Public simulation models of robot hands can load without a warning and still give wrong results. This repository records a check of 15 hand models in MuJoCo, plus a shorter check of files from more makers. It lists what passed as well as what failed.
 
 - [Full table](docs/health_table.md): every hand, every check
-- [Report (PDF, 5 pages)](docs/report/report.pdf): methods, faults, effect on experiments, limits
+- [Report (PDF, 6 pages)](docs/report/report.pdf): methods, faults, effect on experiments, limits
 - [Sources](docs/SOURCES.md): the exact commits that were checked
 - [`repro/`](repro/README.md): scripts for the reported faults
 
@@ -19,7 +19,7 @@ Public simulation models of robot hands can load without a warning and still giv
 | Revo 3 (BrainCo) | the URDF converter adds about 1.2 kg | [brainco-description #8](https://github.com/BrainCoTech/brainco-description/issues/8) |
 | Dex5-S left (Unitree) | recent MuJoCo versions refuse to load the URDF | [unitree_ros #164](https://github.com/unitreerobotics/unitree_ros/issues/164) |
 
-Status on 30 December 2026. The table and report also describe faults that have not been reported yet.
+Status on 31 December 2026. The table and report also describe faults that have not been reported yet.
 
 ## What this does not show
 

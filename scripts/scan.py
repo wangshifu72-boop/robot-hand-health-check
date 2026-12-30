@@ -28,7 +28,7 @@ def rm(s, e):
     s.delete(e) if hasattr(s, "delete") else e.delete()  # MuJoCo < 3.3.3 has element.delete()
 
 
-def fix_base(path):
+def fix_base(path, exclude=()):
     """Remove every joint from the root down to the palm (= first body with 2+ jointed children)."""
     s = mujoco.MjSpec.from_file(path)
     removed, b = [], s.worldbody
@@ -56,6 +56,8 @@ def fix_base(path):
     for j in list(s.joints):
         if j.name in removed:
             rm(s, j)
+    for x, y in exclude:
+        s.add_exclude(bodyname1=x, bodyname2=y)
     return (s.compile(), removed, b.name) if removed else (None, [], b.name)
 
 

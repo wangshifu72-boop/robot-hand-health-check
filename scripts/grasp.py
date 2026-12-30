@@ -39,13 +39,16 @@ def spec(root, hand, var):
 
 
 def trial(a):
-    root, hand, var, seed = a
+    root, hand, var, seed = a[:4]; shape = a[4] if len(a) > 4 else "cylinder"
     rng = np.random.default_rng(seed)
     rad, off = rng.uniform(*((0.018, 0.027) if hand == 'shadow' else (0.020, 0.036))), rng.uniform(-0.008, 0.008, 3)
     close, spread, k = rng.uniform(0.85, 1.0), rng.uniform(-1, 1, 4), rng.integers(6); lf5 = rng.uniform(0, 0.6)
     s = spec(root, hand, var)
     o = s.worldbody.add_body(name="obj"); o.add_freejoint()
-    o.add_geom(type=mujoco.mjtGeom.mjGEOM_CYLINDER, size=[rad, 0.07, 0], mass=0.1, friction=[0.7, 0.005, 0.0001])
+    G = mujoco.mjtGeom
+    if shape == "sphere": rad *= 1.25  # a ball touches fewer links, so it is a little larger
+    ty, size = {"cylinder": (G.mjGEOM_CYLINDER, [rad, 0.07, 0]), "sphere": (G.mjGEOM_SPHERE, [rad, 0, 0]), "box": (G.mjGEOM_BOX, [rad, rad, 0.05])}[shape]
+    o.add_geom(type=ty, size=size, mass=0.1, friction=[0.7, 0.005, 0.0001])
     m = s.compile(); m.opt.gravity[:] = 0; d = mujoco.MjData(m)
     if hand == "shadow":
         A, C, palm = "rh_ffknuckle", "rh_rfknuckle", "rh_palm"; tip = "rh_mfmiddle"
@@ -55,7 +58,8 @@ def trial(a):
     else:
         A, C, palm = "if_px", "rf_px", "palm"; tip = "mf_md"
         sg = 1 if var.startswith("right") else -1  # th_axl is mirrored: positive flexes the right thumb, negative the left
-        tgt = {"th_cmc_act": 1.4, "th_axl_act": sg * 0.9 * close, "th_mcp_act": 0.7 * close, "th_ipl_act": 0.9 * close}
+        ax = 1 if sg > 0 or m.joint("th_axl").axis[2] > 0 or (len(a) > 5 and a[5]) else -1  # the patched left hand uses the right hand's sign; a[5]: send the right hand's command anyway
+        tgt = {"th_cmc_act": 1.4, "th_axl_act": ax * 0.9 * close, "th_mcp_act": 0.7 * close, "th_ipl_act": 0.9 * close}
         for i, f in enumerate(("if", "mf", "rf")): tgt |= {f + "_mcp_act": 1.5 * close, f + "_pip_act": 1.1 * close, f + "_dip_act": 0.8 * close, f + "_rot_act": 0.05 * spread[i] * sg}
         openq = {"th_cmc": 1.4}; d0 = 0.05
     for j, v in openq.items(): d.qpos[m.joint(j).qposadr[0]] = v

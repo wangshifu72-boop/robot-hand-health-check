@@ -1,0 +1,12 @@
+shadow wrist cylinder              hold  19.2 ->  19.8 N, diff +0.67 [+0.42, +0.98]; no grasp 21% -> 20%; thumb touches 71% -> 70%; |diff|>20%: 7%
+shadow wrist sphere                hold  17.1 ->  18.3 N, diff +1.14 [+0.75, +1.59]; no grasp 15% -> 12%; thumb touches 74% -> 75%; |diff|>20%: 14%
+shadow wrist box                   hold   7.3 ->   7.4 N, diff +0.11 [+0.04, +0.18]; no grasp 70% -> 70%; thumb touches 30% -> 30%; |diff|>20%: 1%
+leap right cylinder              hold  22.4 ->  22.4 N, diff +0.00 [+0.00, +0.00]; no grasp 30% -> 30%; thumb touches 50% -> 50%; |diff|>20%: 0%
+leap right sphere                hold  11.2 ->  11.2 N, diff +0.00 [+0.00, +0.00]; no grasp 44% -> 44%; thumb touches 48% -> 48%; |diff|>20%: 0%
+leap right box                   hold  12.0 ->  12.0 N, diff +0.00 [+0.00, +0.00]; no grasp 63% -> 63%; thumb touches 27% -> 27%; |diff|>20%: 0%
+leap left  cylinder              hold  22.0 ->  21.8 N, diff -0.13 [-1.26, +1.04]; no grasp 23% -> 29%; thumb touches 55% -> 59%; |diff|>20%: 49%
+leap left  sphere                hold  14.5 ->  11.9 N, diff -2.57 [-3.92, -1.25]; no grasp 20% -> 42%; thumb touches 62% -> 51%; |diff|>20%: 67%
+leap left  box                   hold  10.7 ->  11.7 N, diff +0.96 [-0.08, +1.99]; no grasp 64% -> 64%; thumb touches 26% -> 23%; |diff|>20%: 23%
+leap left  cylinder same command hold  25.5 ->  21.8 N, diff -3.64 [-4.86, -2.47]; no grasp 18% -> 29%; thumb touches 78% -> 59%; |diff|>20%: 42%
+leap left  sphere   same command hold   9.5 ->  11.9 N, diff +2.45 [+0.92, +4.01]; no grasp 34% -> 42%; thumb touches 50% -> 51%; |diff|>20%: 71%
+leap left  box      same command hold  13.1 ->  11.7 N, diff -1.42 [-2.59, -0.30]; no grasp 60% -> 64%; thumb touches 28% -> 23%; |diff|>20%: 24%

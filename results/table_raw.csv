@@ -1,6 +1,12 @@
 model,mass_kg,rest_pairs,rest_depth_mm,hold_drift,blocked_by_contact,short_without_contact,limit_over_max,fixed_pairs,fixed_depth_mm,fixed_blocked,fixed_drift,versions,rest_same_all_versions
 leap_hand__left_hand,0.744,0,0,0.0256,8,0,24.86,n/a,n/a,n/a,n/a,4.2.0,True
 leap_hand__right_hand,0.746,0,0,0.0256,8,0,24.86,n/a,n/a,n/a,n/a,3.5.0 3.9.0 3.17.0 4.0.1 4.2.0,True
+m4_adroit_pen,65.89932,0,0,0.08,6,8,0.03,n/a,n/a,n/a,n/a,3.5.0 3.9.0 3.17.0 4.0.1 4.2.0,True
+m4_gym_reach,5.011,0,0,0.0835,6,4,0.04,1,3.1,8,0.7399,4.2.0,True
+m4_rs_fourier_left,1.86652,5,14.7,0.3807,11,0,15.81,n/a,n/a,n/a,n/a,3.5.0 3.9.0 3.17.0 4.0.1 4.2.0,True
+m4_rs_fourier_right,6.66686,5,14.6,0.3628,11,0,8.08,n/a,n/a,n/a,n/a,3.5.0 3.9.0 3.17.0 4.0.1 4.2.0,True
+m4_rs_inspire_left,1.81966,0,0,0.0762,0,0,17.74,n/a,n/a,n/a,n/a,3.5.0 3.9.0 3.17.0 4.0.1 4.2.0,True
+m4_rs_inspire_right,1.81984,0,0,0.0762,0,0,17.74,n/a,n/a,n/a,n/a,3.5.0 3.9.0 3.17.0 4.0.1 4.2.0,True
 shadow_dexee__shadow_dexee,4.13947,8,8.0,0.0735,6,0,0.13,n/a,n/a,n/a,n/a,3.5.0 3.9.0 3.17.0 4.0.1 4.2.0,True
 shadow_hand__left_hand,3.794,0,0,0.0659,10,0,0.29,4,1.0,12,0.0268,4.2.0,True
 shadow_hand__right_hand,3.794,0,0,0.0659,10,0,0.29,4,1.0,12,0.0268,3.5.0 3.17.0 4.0.1 4.2.0,True

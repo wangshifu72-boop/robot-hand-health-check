@@ -14,7 +14,7 @@ Many robot-learning results rest on public simulation models of robot hands. A m
 - **The second batch added three faults:** a hand that weighs five times as much as its twin, a converter that adds 1.2 kg to a hand, and a file that newer MuJoCo versions refuse to load (Section 4).
 - **Nine of the 15 models had no fault we would report.** Two of them get stuck finger joints if the user fixes the palm to the world, and one has almost no collision shapes and could not be tested for contact.
 
-All results are from simulation. We did not compare any model with a real hand. Seven of the faults have been reported to the maintainers: mujoco_menagerie issues 426 and 427, tesollo_model issue 6, dexrobot_mujoco issue 4, robosuite issue 902, brainco-description issue 8 and unitree_ros issue 164. Tesollo has reproduced its fault on all 13 files. The other maintainers had not replied when this was written, and no patch has been submitted yet.
+All results are from simulation. We did not compare any model with a real hand. Seven of the faults have been reported to the maintainers: mujoco_menagerie issues 426 and 427, tesollo_model issue 6, dexrobot_mujoco issue 4, robosuite issue 902, brainco-description issue 8 and unitree_ros issue 164. Tesollo has reproduced its fault on all 13 files. The other maintainers had not replied when this was written, and one patch has been submitted (tesollo_model pull request 7).
 
 ## 1. What we checked
 
@@ -63,7 +63,7 @@ The base joints J3 of the four fingers have a range up to 90 degrees. With the t
 
 Lowering the top of three palm boxes by 1.1 mm and of the little finger's palm box by 1.3 mm lets all four joints reach 90 degrees without contact.
 
-*Effect.* We ran 400 paired grasps of a cylinder with the original and the patched model. The mean pull-out force rose from 20.0 N to 20.5 N (difference 0.45 N, 95 % interval 0.29 to 0.62). This is small. The fault matters more for tasks that need a full fist or that compare joint angles with a real hand.
+*Effect.* We ran 400 paired grasps of a cylinder with the original and the patched model. The mean pull-out force rose from 20.0 N to 20.5 N (difference 0.45 N, 95 % interval 0.29 to 0.62). A second run with 400 new grasps per object gave +0.67 N for a cylinder, +1.14 N for a ball and +0.11 N for a box. These changes are small. The fault matters more for tasks that need a full fist or that compare joint angles with a real hand.
 
 *If the wrist is removed.* The knuckles then start 0.3 to 1.0 mm inside the palm. The little finger's palm joint is stuck on every version we tried. The side-swing joints of the other three fingers are stuck from MuJoCo 3.17 on. Four contact exclusions in the user's modified copy fix this.
 
@@ -79,7 +79,17 @@ On both hands, the joint `th_axl` has the range that belongs to `th_cmc`, and `t
 
 On the left hand, `th_axl` also turns in the opposite sense to the right hand, but it has the right hand's range. The left thumb mirrors the right one, to within 1.5 mm, only if the sign of this joint is reversed.
 
-*Effect.* We sampled random poses within the joint ranges and counted those with the thumb tip within 50 mm of a fingertip. For the index, middle and ring fingers, the shares on the left hand are 1.28, 0.76 and 0.29 %. After the fix they are 1.91, 1.82 and 1.05 %, close to the right hand. The gain comes from the direction, not from the shifted ranges. A test with grasps of a cylinder showed no clear difference on average.
+*Effect.* We sampled random poses within the joint ranges and counted those with the thumb tip within 50 mm of a fingertip. For the index, middle and ring fingers, the shares on the left hand are 1.28, 0.76 and 0.29 %. After the fix they are 1.91, 1.82 and 1.05 %, close to the right hand. The gain comes from the direction, not from the shifted ranges. 
+
+The fix does not make grasps stronger in general. We ran 400 paired grasps per object with the left hand. The thumb command had the sign that closes the thumb on each model.
+
+| Object | Mean pull-out force, shipped and fixed (N) | Difference, 95 % interval (N) | Failed grasps | Trials that change by more than 20 % |
+|---|---|---|---|---|
+| Cylinder | 22.0, 21.8 | -0.1 (-1.3 to 1.0) | 23 %, 29 % | 49 % |
+| Ball | 14.5, 11.9 | -2.6 (-3.9 to -1.3) | 20 %, 42 % | 67 % |
+| Box | 10.7, 11.7 | +1.0 (-0.1 to 2.0) | 64 %, 64 % | 23 % |
+
+So the fault changes many single results, in a direction that depends on the object. The closing command was not tuned for either model. On the right hand, these grasps do not use the part of the range that changes, and the results are identical.
 
 *Spread.* We looked at 12 files in nine other public repositories that contain a copy of this model. Ten have the same two ranges. One has the same ranges shifted by a constant. One has already changed the direction on the left hand.
 
@@ -93,7 +103,7 @@ The original author removed the limit on purpose, because of "weird interactions
 
 All 13 MuJoCo files in this repository have the same fault. MuJoCo collides with the convex hull of each mesh. The hull of the palm covers the places where the fingers are attached, so the finger bases start 19 to 31 mm inside it. With no gravity and no command, the joints move by 1.6 to 3.9 rad within two seconds. The meshes themselves do not appear to intersect.
 
-Putting the palm in its own named body and excluding the overlapping pairs removed the contacts and the motion in all 13 files. Splitting the palm mesh into convex pieces would be cleaner, because it keeps the real contact between the palm and the second finger links.
+Putting the palm in its own named body and excluding the overlapping pairs removed the contacts at the default pose and the motion in all 13 files. The motion also appears when the hand is attached to a moving body (0.9 to 2.7 rad in the six files tested). We have submitted this fix as pull request 7. Splitting the palm mesh into convex pieces would be cleaner, because it keeps the real contact between the palm and the second finger links.
 
 ### 3.5 DexHand021: oscillation on MuJoCo 4.x
 
@@ -125,6 +135,8 @@ Here we mainly compared files that should agree: the left hand with the right, a
 
 **Unitree Dex5-S.** MuJoCo 3.17 and later refuse to load the left-hand URDF. One 0.7 g link has an inertia that no rigid body can have, probably because of rounding.
 
+**Shadow Hand in Gymnasium-Robotics, with the wrist joints removed.** The file as shipped passes. If a user removes the two wrist joints, the thumb base starts 3.1 mm inside the palm. On MuJoCo 3.9.0, 11 of 73 runs then diverge, one of them with no command at all. On 3.17.0, 4.0.1 and 4.2.0 nothing diverges, but peak joint speeds are about four times higher (37 instead of 10 rad/s). Excluding contact between the palm and the thumb base removes both effects on all versions we tested.
+
 **Smaller points.** The MuJoCo files of the Unitree G1 with hands still have an old thumb limit that is 6.5° too wide. In dex-urdf and ManiSkill, the finger inertias of the Ability Hand are 100 times the maker's 2023 values. This looks like a deliberate change for stability, but it is not documented. It has no visible effect with a stiff position controller and a clear one with a weak controller.
 
 ## 5. What existing tools find
@@ -152,7 +164,7 @@ Three of the eight faults are found directly by an existing tool, so those tools
 ## 6. Limits of this work
 
 - **Simulation only.** We do not know how much any fault changes the transfer to a real hand.
-- **Narrow grasp test.** The grasps used a cylinder pulled out of the hand with a fixed closing command. Other objects or learned controllers may react differently.
+- **Narrow grasp test.** The grasps used a cylinder, a ball and a box, each pulled out of the hand after a fixed closing command. The torque-limit test used the cylinder only. Learned controllers may react differently.
 - **Maker data.** For several hands we could not read a mass or torque on the maker's page. These are marked "not verified". Passing our checks does not mean that the mass is right.
 - **Search for earlier reports.** We searched titles and descriptions of issues and pull requests, and used keyword search. We may have missed a report in a comment.
 - **Tests of the patches.** The LEAP thumb, Shadow Hand and DEX-EE patches together pass the full model test suite of Menagerie, its format check and its licence check. The torque-limit patch was tested on the LEAP Hand only.

@@ -1,0 +1,81 @@
+4.2.0 overlap at rest {('robot0:palm', 'robot0:thbase')}
+4.2.0 shipped removed  bad 0 of 81
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+4.2.0 fixed removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 37.5 False robot0:A_THJ0 -1.571 contact
+   peak 36.8 False robot0:A_THJ1 0.524 contact
+   peak 36.7 False robot0:A_MFJ3 -0.349 contact
+   peak 36.6 False robot0:A_MFJ1 1.571 contact
+4.2.0 fixed+exclude removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+3.17.0 overlap at rest {('robot0:palm', 'robot0:thbase')}
+3.17.0 shipped removed  bad 0 of 81
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+3.17.0 fixed removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 37.6 False robot0:A_RFJ3 -0.349 contact
+   peak 37.4 False robot0:A_FFJ3 0.349 contact
+   peak 37.4 False robot0:A_RFJ1 1.571 contact
+   peak 36.1 False robot0:A_MFJ3 0.349 contact
+3.17.0 fixed+exclude removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+ValueError: Error: joint 'robot0:WRJ1' not found in tendon 0, wrap 0
+3.5.0 overlap at rest {('robot0:palm', 'robot0:thbase')}
+3.5.0 shipped removed  bad 0 of 81
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+3.5.0 fixed removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+3.5.0 fixed+exclude removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+3.9.0 overlap at rest {('robot0:palm', 'robot0:thbase')}
+3.9.0 shipped removed  bad 0 of 81
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+3.9.0 fixed removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 11 of 73
+   peak 12814031.0 True robot0:A_THJ1 0.524 contact
+   peak 12042858.8 True robot0:A_THJ3 1.222 contact
+   peak 8461496.3 True robot0:A_FFJ3 -0.349 contact
+   peak 8161044.6 True robot0:A_LFJ3 -0.349 contact
+3.9.0 fixed+exclude removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+4.0.1 overlap at rest {('robot0:palm', 'robot0:thbase')}
+4.0.1 shipped removed  bad 0 of 81
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
+4.0.1 fixed removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 37.4 False robot0:A_RFJ1 1.571 contact
+   peak 37.4 False robot0:A_THJ0 -1.571 contact
+   peak 36.7 False robot0:A_RFJ3 -0.349 contact
+   peak 36.7 False robot0:A_LFJ4 0.785 contact
+4.0.1 fixed+exclude removed ['robot0:WRJ1', 'robot0:WRJ0'] bad 0 of 73
+   peak 9.9 False robot0:A_THJ3 1.222 contact
+   peak 9.9 False robot0:A_THJ3 1.222 no contact
+   peak 9.0 False robot0:A_LFJ2 1.571 contact
+   peak 9.0 False robot0:A_LFJ2 1.571 no contact
