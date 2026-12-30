@@ -1,0 +1,4 @@
+__pycache__/
+.venv*/
+third_party/
+MUJOCO_LOG.TXT

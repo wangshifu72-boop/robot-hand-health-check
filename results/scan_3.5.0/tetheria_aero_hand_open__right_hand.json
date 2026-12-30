@@ -1,0 +1,293 @@
+{
+ "model": "third_party/menagerie/tetheria_aero_hand_open/right_hand.xml",
+ "mujoco": "3.5.0",
+ "nbody": 23,
+ "njnt": 16,
+ "nu": 7,
+ "shipped": {
+  "rest": {},
+  "mass": 0.44666,
+  "hold_drift": 0.0023,
+  "hold_joint": "right_thumb_mcp",
+  "random_peak_qvel": 0.7,
+  "warnings": {},
+  "travel": [
+   {
+    "act": "right_index_A_tendon",
+    "side": "lo",
+    "target": 0.0585,
+    "len_on": 0.0616,
+    "len_off": 0.0616,
+    "force_on": -30.672,
+    "force_off": -30.672,
+    "q_on": {
+     "right_index_mcp_flex": 1.576,
+     "right_index_pip": 1.572,
+     "right_index_dip": 1.573
+    },
+    "q_off": {
+     "right_index_mcp_flex": 1.576,
+     "right_index_pip": 1.572,
+     "right_index_dip": 1.573
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_index_A_tendon",
+    "side": "hi",
+    "target": 0.1104,
+    "len_on": 0.1075,
+    "len_off": 0.1075,
+    "force_on": 28.659,
+    "force_off": 28.659,
+    "q_on": {
+     "right_index_mcp_flex": -0.004,
+     "right_index_pip": -0.003,
+     "right_index_dip": -0.003
+    },
+    "q_off": {
+     "right_index_mcp_flex": -0.004,
+     "right_index_pip": -0.003,
+     "right_index_dip": -0.003
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_middle_A_tendon",
+    "side": "lo",
+    "target": 0.0585,
+    "len_on": 0.0621,
+    "len_off": 0.0621,
+    "force_on": -36.206,
+    "force_off": -36.206,
+    "q_on": {
+     "right_middle_mcp_flex": 1.577,
+     "right_middle_pip": 1.573,
+     "right_middle_dip": 1.574
+    },
+    "q_off": {
+     "right_middle_mcp_flex": 1.577,
+     "right_middle_pip": 1.573,
+     "right_middle_dip": 1.574
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_middle_A_tendon",
+    "side": "hi",
+    "target": 0.1104,
+    "len_on": 0.1082,
+    "len_off": 0.1082,
+    "force_on": 21.831,
+    "force_off": 21.831,
+    "q_on": {
+     "right_middle_mcp_flex": -0.003,
+     "right_middle_pip": -0.003,
+     "right_middle_dip": -0.002
+    },
+    "q_off": {
+     "right_middle_mcp_flex": -0.003,
+     "right_middle_pip": -0.003,
+     "right_middle_dip": -0.002
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_ring_A_tendon",
+    "side": "lo",
+    "target": 0.0585,
+    "len_on": 0.0616,
+    "len_off": 0.0616,
+    "force_on": -30.634,
+    "force_off": -30.634,
+    "q_on": {
+     "right_ring_mcp_flex": 1.576,
+     "right_ring_pip": 1.572,
+     "right_ring_dip": 1.573
+    },
+    "q_off": {
+     "right_ring_mcp_flex": 1.576,
+     "right_ring_pip": 1.572,
+     "right_ring_dip": 1.573
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_ring_A_tendon",
+    "side": "hi",
+    "target": 0.1104,
+    "len_on": 0.1075,
+    "len_off": 0.1075,
+    "force_on": 28.697,
+    "force_off": 28.697,
+    "q_on": {
+     "right_ring_mcp_flex": -0.004,
+     "right_ring_pip": -0.003,
+     "right_ring_dip": -0.003
+    },
+    "q_off": {
+     "right_ring_mcp_flex": -0.004,
+     "right_ring_pip": -0.003,
+     "right_ring_dip": -0.003
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_pinky_A_tendon",
+    "side": "lo",
+    "target": 0.0585,
+    "len_on": 0.0637,
+    "len_off": 0.0637,
+    "force_on": -51.63,
+    "force_off": -51.63,
+    "q_on": {
+     "right_pinky_mcp_flex": 1.58,
+     "right_pinky_pip": 1.575,
+     "right_pinky_dip": 1.575
+    },
+    "q_off": {
+     "right_pinky_mcp_flex": 1.58,
+     "right_pinky_pip": 1.575,
+     "right_pinky_dip": 1.575
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_pinky_A_tendon",
+    "side": "hi",
+    "target": 0.1104,
+    "len_on": 0.1093,
+    "len_off": 0.1093,
+    "force_on": 10.647,
+    "force_off": 10.647,
+    "q_on": {
+     "right_pinky_mcp_flex": -0.001,
+     "right_pinky_pip": -0.002,
+     "right_pinky_dip": -0.001
+    },
+    "q_off": {
+     "right_pinky_mcp_flex": -0.001,
+     "right_pinky_pip": -0.002,
+     "right_pinky_dip": -0.001
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_thumb_A_cmc_abd",
+    "side": "lo",
+    "target": -0.1,
+    "len_on": -0.0012,
+    "len_off": -0.0012,
+    "force_on": -0.099,
+    "force_off": -0.099,
+    "q_on": {
+     "right_thumb_cmc_abd": -0.001
+    },
+    "q_off": {
+     "right_thumb_cmc_abd": -0.001
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_thumb_A_cmc_abd",
+    "side": "hi",
+    "target": 1.75,
+    "len_on": 1.7454,
+    "len_off": 1.7454,
+    "force_on": 0.005,
+    "force_off": 0.005,
+    "q_on": {
+     "right_thumb_cmc_abd": 1.745
+    },
+    "q_off": {
+     "right_thumb_cmc_abd": 1.745
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_th1_A_tendon",
+    "side": "lo",
+    "target": 0.0262,
+    "len_on": 0.0271,
+    "len_off": 0.0271,
+    "force_on": -9.838,
+    "force_off": -9.838,
+    "q_on": {
+     "right_thumb_cmc_flex": 0.878
+    },
+    "q_off": {
+     "right_thumb_cmc_flex": 0.878
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_th1_A_tendon",
+    "side": "hi",
+    "target": 0.0384,
+    "len_on": 0.0384,
+    "len_off": 0.0384,
+    "force_on": 0.317,
+    "force_off": 0.317,
+    "q_on": {
+     "right_thumb_cmc_flex": -0.0
+    },
+    "q_off": {
+     "right_thumb_cmc_flex": -0.0
+    },
+    "pairs": {}
+   },
+   {
+    "act": "right_th2_A_tendon",
+    "side": "lo",
+    "target": 0.0816,
+    "len_on": 0.0834,
+    "len_off": 0.0833,
+    "force_on": -18.135,
+    "force_off": -17.746,
+    "q_on": {
+     "right_thumb_cmc_flex": -0.001,
+     "right_thumb_mcp": 1.478,
+     "right_thumb_ip": 1.483
+    },
+    "q_off": {
+     "right_thumb_cmc_flex": -0.001,
+     "right_thumb_mcp": 1.48,
+     "right_thumb_ip": 1.485
+    },
+    "pairs": {
+     "palm | right_thumb_distal_link": -0.005
+    }
+   },
+   {
+    "act": "right_th2_A_tendon",
+    "side": "hi",
+    "target": 0.1121,
+    "len_on": 0.11,
+    "len_off": 0.11,
+    "force_on": 20.945,
+    "force_off": 20.945,
+    "q_on": {
+     "right_thumb_cmc_flex": 0.041,
+     "right_thumb_mcp": -0.004,
+     "right_thumb_ip": -0.003
+    },
+    "q_off": {
+     "right_thumb_cmc_flex": 0.041,
+     "right_thumb_mcp": -0.004,
+     "right_thumb_ip": -0.003
+    },
+    "pairs": {}
+   }
+  ],
+  "limits": {
+   "right_thumb_cmc_abd": {
+    "F": 1.85,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.0222,
+    "over_hi": 0.0222
+   }
+  }
+ },
+ "palm": "palm",
+ "removed": []
+}

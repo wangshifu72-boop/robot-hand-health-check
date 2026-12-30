@@ -1,0 +1,325 @@
+{
+ "model": "third_party/up/AmazingHand/Demo/AHSimulation/AHSimulation/AH_Right/mjcf/scene.xml",
+ "mujoco": "4.0.1",
+ "nbody": 38,
+ "njnt": 32,
+ "nu": 8,
+ "shipped": {
+  "rest": {},
+  "mass": 0.10524,
+  "hold_drift": 0.0,
+  "hold_joint": "",
+  "random_peak_qvel": 0.0,
+  "warnings": {},
+  "travel": [
+   {
+    "act": "finger1_motor1",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger1_motor1": -1.571
+    },
+    "q_off": {
+     "finger1_motor1": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger1_motor1",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": -0.0,
+    "force_off": -0.0,
+    "q_on": {
+     "finger1_motor1": 1.571
+    },
+    "q_off": {
+     "finger1_motor1": 1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger1_motor2",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger1_motor2": -1.571
+    },
+    "q_off": {
+     "finger1_motor2": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger1_motor2",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": -0.0,
+    "force_off": -0.0,
+    "q_on": {
+     "finger1_motor2": 1.571
+    },
+    "q_off": {
+     "finger1_motor2": 1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger2_motor1",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": -0.0,
+    "force_off": -0.0,
+    "q_on": {
+     "finger2_motor1": -1.571
+    },
+    "q_off": {
+     "finger2_motor1": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger2_motor1",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": -0.0,
+    "force_off": -0.0,
+    "q_on": {
+     "finger2_motor1": 1.571
+    },
+    "q_off": {
+     "finger2_motor1": 1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger2_motor2",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger2_motor2": -1.571
+    },
+    "q_off": {
+     "finger2_motor2": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger2_motor2",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger2_motor2": 1.571
+    },
+    "q_off": {
+     "finger2_motor2": 1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger3_motor1",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger3_motor1": -1.571
+    },
+    "q_off": {
+     "finger3_motor1": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger3_motor1",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": -0.0,
+    "force_off": -0.0,
+    "q_on": {
+     "finger3_motor1": 1.571
+    },
+    "q_off": {
+     "finger3_motor1": 1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger3_motor2",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger3_motor2": -1.571
+    },
+    "q_off": {
+     "finger3_motor2": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger3_motor2",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": -0.0,
+    "force_off": -0.0,
+    "q_on": {
+     "finger3_motor2": 1.571
+    },
+    "q_off": {
+     "finger3_motor2": 1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger4_motor1",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger4_motor1": -1.571
+    },
+    "q_off": {
+     "finger4_motor1": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger4_motor1",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": -0.0,
+    "force_off": -0.0,
+    "q_on": {
+     "finger4_motor1": 1.571
+    },
+    "q_off": {
+     "finger4_motor1": 1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger4_motor2",
+    "side": "lo",
+    "target": -1.5708,
+    "len_on": -1.5708,
+    "len_off": -1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger4_motor2": -1.571
+    },
+    "q_off": {
+     "finger4_motor2": -1.571
+    },
+    "pairs": {}
+   },
+   {
+    "act": "finger4_motor2",
+    "side": "hi",
+    "target": 1.5708,
+    "len_on": 1.5708,
+    "len_off": 1.5708,
+    "force_on": 0.0,
+    "force_off": 0.0,
+    "q_on": {
+     "finger4_motor2": 1.571
+    },
+    "q_off": {
+     "finger4_motor2": 1.571
+    },
+    "pairs": {}
+   }
+  ],
+  "limits": {
+   "finger1_motor1": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.618,
+    "over_hi": -1.5708
+   },
+   "finger1_motor2": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.6283,
+    "over_hi": 0.6283
+   },
+   "finger2_motor1": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.618,
+    "over_hi": -1.5708
+   },
+   "finger2_motor2": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.6283,
+    "over_hi": 0.6283
+   },
+   "finger3_motor1": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.618,
+    "over_hi": -1.5708
+   },
+   "finger3_motor2": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.6283,
+    "over_hi": 0.6283
+   },
+   "finger4_motor1": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.618,
+    "over_hi": -1.5708
+   },
+   "finger4_motor2": {
+    "F": 157.08,
+    "src": "kp*range (no force limit)",
+    "over_lo": 0.6283,
+    "over_hi": 0.6283
+   }
+  }
+ },
+ "palm": "r_wrist_interface",
+ "removed": []
+}

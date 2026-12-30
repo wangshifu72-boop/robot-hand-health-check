@@ -1,0 +1,26 @@
+{
+ "model": "third_party/up/tesollo_model/dg5f/dg5f_left.xml",
+ "mujoco": "3.5.0",
+ "nbody": 21,
+ "njnt": 20,
+ "nu": 0,
+ "shipped": {
+  "rest": {
+   "link_1_1 | world": -30.3,
+   "link_1_2 | world": -1.779,
+   "link_2_1 | world": -23.943,
+   "link_3_1 | world": -30.973,
+   "link_4_1 | world": -24.051,
+   "link_5_1 | world": -19.567
+  },
+  "mass": 0.8128,
+  "hold_drift": 2.0023,
+  "hold_joint": "joing_2_2",
+  "random_peak_qvel": 62.9,
+  "warnings": {},
+  "travel": [],
+  "limits": {}
+ },
+ "palm": "world",
+ "removed": []
+}
