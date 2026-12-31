@@ -115,7 +115,7 @@ The actuators have a very high damping gain (`kv=50`) on links with inertias of 
 
 We sent each of the 20 joints to 25, 50, 75 and 100 % of its range. On MuJoCo 3.17.0, 1 of 80 targets was missed. On 4.0.1 and 4.2.0, 25 of 80 were missed. There was no warning. Slow ramps of 0.05 s or longer did not cause the oscillation.
 
-Adding an armature of 0.01 kg·m² removes all 25 misses and changes the behaviour on 3.17.0 only slightly. This value was chosen for stability and is not a measured property of the motor.
+Adding an armature of 0.01 kg·m² removes all 25 misses and changes the behaviour on 3.17.0 only slightly. It does not stop an oscillation that has already started; that takes about 0.025 kg·m² at the default 1 ms step and 0.05 at 2 ms. These values were chosen for stability and are not measured properties of the motor.
 
 ### 3.6 DexHand021: wrong base mass
 
